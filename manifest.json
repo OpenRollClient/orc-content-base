@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "orc-content-base",
+  "title": "Base content",
+  "kind": "base",
+  "repository": "https://github.com/OpenRollClient/orc-content-base",
+  "status": "awaiting-assets",
+  "release": null,
+  "relatedProjects": [
+    "https://github.com/OpenRollClient/orc-content"
+  ],
+  "assets": []
+}
